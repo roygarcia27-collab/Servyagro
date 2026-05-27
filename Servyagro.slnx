@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path="../../../Users/Roy.LAPTOP-OBET42TG/Downloads/Readme.md" />
+  </Folder>
+  <Project Path="Servyagro.Application/Servyagro.Application.csproj" />
+  <Project Path="Servyagro.Domain/Servyagro.Domain.csproj" />
+  <Project Path="Servyagro.Infrastructure/Servyagro.Infrastructure.csproj" />
+  <Project Path="Servyagro.Tests/Servyagro.Tests.csproj" />
+  <Project Path="Servyagro.Web/Servyagro.Web.csproj" />
+</Solution>

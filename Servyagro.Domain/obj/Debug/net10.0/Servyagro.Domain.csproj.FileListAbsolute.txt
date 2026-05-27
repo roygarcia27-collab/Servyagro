@@ -1,0 +1,11 @@
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\bin\Debug\net10.0\Servyagro.Domain.deps.json
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\bin\Debug\net10.0\Servyagro.Domain.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\bin\Debug\net10.0\Servyagro.Domain.pdb
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\Servyagro.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\Servyagro.Domain.AssemblyInfoInputs.cache
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\Servyagro.Domain.AssemblyInfo.cs
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\Servyagro.Domain.csproj.CoreCompileInputs.cache
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\Servyagro.Domain.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\refint\Servyagro.Domain.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\Servyagro.Domain.pdb
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Domain\obj\Debug\net10.0\ref\Servyagro.Domain.dll

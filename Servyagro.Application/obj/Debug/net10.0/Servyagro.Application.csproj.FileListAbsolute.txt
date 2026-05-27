@@ -1,0 +1,15 @@
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\bin\Debug\net10.0\Servyagro.Application.deps.json
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\bin\Debug\net10.0\Servyagro.Application.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\bin\Debug\net10.0\Servyagro.Application.pdb
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\bin\Debug\net10.0\Servyagro.Domain.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\bin\Debug\net10.0\Servyagro.Domain.pdb
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.csproj.AssemblyReference.cache
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.AssemblyInfoInputs.cache
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.AssemblyInfo.cs
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.csproj.CoreCompileInputs.cache
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagr.3E31D12D.Up2Date
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\refint\Servyagro.Application.dll
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\Servyagro.Application.pdb
+C:\Proyectos\Visual estudio\Servyagro\Servyagro.Application\obj\Debug\net10.0\ref\Servyagro.Application.dll

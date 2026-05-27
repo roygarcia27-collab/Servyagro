@@ -1,0 +1,941 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\Visual estudio\\Servyagro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{254AFEB7-0329-AF49-FB51-15B2E337EB20}|Elementos de la soluci\u00F3n{254AFEB7-0329-AF49-FB51-15B2E337EB20}|C:\\Users\\Roy.LAPTOP-OBET42TG\\Downloads\\Readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.application\\servyagro.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|solutionrelative:servyagro.application\\servyagro.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.application\\dtos\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|solutionrelative:servyagro.application\\dtos\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\categoriacontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\categoriacontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\viewmodels\\detalleventacreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\viewmodels\\detalleventacreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\mappingprofiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\mappingprofiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.application\\dtos\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|solutionrelative:servyagro.application\\dtos\\proveedordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\categoriadtotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\categoriadtotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\dbcontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\dbcontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\categoriaentitytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\categoriaentitytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\entities\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\entities\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\categoria\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\categoria\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\categoria\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\categoria\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\categoria\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\categoria\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FFC831-100F-C2B9-5D5F-5845AE3889BF}|Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.infrastructure\\migrations\\20260526060619_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FFC831-100F-C2B9-5D5F-5845AE3889BF}|Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj|solutionrelative:servyagro.infrastructure\\migrations\\20260526060619_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FFC831-100F-C2B9-5D5F-5845AE3889BF}|Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.infrastructure\\servyagro.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45FFC831-100F-C2B9-5D5F-5845AE3889BF}|Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj|solutionrelative:servyagro.infrastructure\\servyagro.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FFC831-100F-C2B9-5D5F-5845AE3889BF}|Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.infrastructure\\data\\servyagrodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FFC831-100F-C2B9-5D5F-5845AE3889BF}|Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj|solutionrelative:servyagro.infrastructure\\data\\servyagrodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\entities\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\entities\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\entities\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\entities\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\entities\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\entities\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\entities\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\servyagro.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\servyagro.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.tests\\servyagro.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{95A32C9D-BBC7-78CE-1CA1-98A3FF71D54F}|Servyagro.Tests\\Servyagro.Tests.csproj|solutionrelative:servyagro.tests\\servyagro.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.domain\\servyagro.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CB585FD8-C342-04B3-39B3-F65EB3AACD0C}|Servyagro.Domain\\Servyagro.Domain.csproj|solutionrelative:servyagro.domain\\servyagro.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\controllers\\proveedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\controllers\\proveedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\proveedor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\proveedor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\proveedor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\proveedor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\proveedor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\proveedor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\proveedor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\proveedor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.application\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|solutionrelative:servyagro.application\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\cliente\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\cliente\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\cliente\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\cliente\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\cliente\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\cliente\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\cliente\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\cliente\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.application\\dtos\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B41D09-1FD4-DF44-FCAA-939B3F5894E5}|Servyagro.Application\\Servyagro.Application.csproj|solutionrelative:servyagro.application\\dtos\\productodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\producto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\producto\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\producto\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\producto\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\producto\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\producto\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\producto\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\producto\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\viewmodels\\ventacreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\viewmodels\\ventacreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\venta\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\venta\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\venta\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\venta\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|c:\\proyectos\\visual estudio\\servyagro\\servyagro.web\\views\\venta\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{863BB642-146E-3FF8-E015-B2422FD8C26D}|Servyagro.Web\\Servyagro.Web.csproj|solutionrelative:servyagro.web\\views\\venta\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "Servyagro.Web\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:13:11.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Servyagro.Web\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:28:57.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Controllers\\ProductoController.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Servyagro.Web\\Controllers\\ProductoController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:32:35.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Readme.md",
+              "DocumentMoniker": "C:\\Users\\Roy.LAPTOP-OBET42TG\\Downloads\\Readme.md",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\Roy.LAPTOP-OBET42TG\\Downloads\\Readme.md",
+              "ToolTip": "C:\\Users\\Roy.LAPTOP-OBET42TG\\Downloads\\Readme.md",
+              "RelativeToolTip": "..\\..\\..\\Users\\Roy.LAPTOP-OBET42TG\\Downloads\\Readme.md",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAAAOQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-26T17:14:18.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Servyagro.Web\\appsettings.json",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\appsettings.json",
+              "RelativeToolTip": "Servyagro.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T05:21:06.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaDto.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\CategoriaDto.cs",
+              "RelativeDocumentMoniker": "Servyagro.Application\\DTOs\\CategoriaDto.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\CategoriaDto.cs",
+              "RelativeToolTip": "Servyagro.Application\\DTOs\\CategoriaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:09:07.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriaControllerTests.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\CategoriaControllerTests.cs",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\CategoriaControllerTests.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\CategoriaControllerTests.cs",
+              "RelativeToolTip": "Servyagro.Tests\\CategoriaControllerTests.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwBkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:03:47.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Servyagro.Application.csproj",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\Servyagro.Application.csproj",
+              "RelativeDocumentMoniker": "Servyagro.Application\\Servyagro.Application.csproj",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\Servyagro.Application.csproj",
+              "RelativeToolTip": "Servyagro.Application\\Servyagro.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T04:31:02.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DetalleVentaCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\ViewModels\\DetalleVentaCreateViewModel.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\ViewModels\\DetalleVentaCreateViewModel.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\ViewModels\\DetalleVentaCreateViewModel.cs",
+              "RelativeToolTip": "Servyagro.Web\\ViewModels\\DetalleVentaCreateViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:42:27.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Venta\\Create.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Venta\\Create.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Venta\\Create.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Venta\\Create.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAEBVwPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:43:21.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Servyagro.Web\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:11:18.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "VentaCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\ViewModels\\VentaCreateViewModel.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\ViewModels\\VentaCreateViewModel.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\ViewModels\\VentaCreateViewModel.cs",
+              "RelativeToolTip": "Servyagro.Web\\ViewModels\\VentaCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:42:33.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Controllers\\VentaController.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "Servyagro.Web\\Controllers\\VentaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:42:47.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Venta\\Index.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Venta\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Venta\\Index.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Venta\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:42:54.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Venta\\Details.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Venta\\Details.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Venta\\Details.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Venta\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:43:04.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Index.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Producto\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Index.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Producto\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAEBVwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:32:45.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Create.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Producto\\Create.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Create.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Producto\\Create.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAEBVwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:33:08.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Producto\\Edit.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Edit.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Producto\\Edit.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAEBVwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:33:18.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductoDto.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\ProductoDto.cs",
+              "RelativeDocumentMoniker": "Servyagro.Application\\DTOs\\ProductoDto.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\ProductoDto.cs",
+              "RelativeToolTip": "Servyagro.Application\\DTOs\\ProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:32:14.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Producto\\Delete.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Producto\\Delete.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Producto\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:33:27.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ClienteDto.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\ClienteDto.cs",
+              "RelativeDocumentMoniker": "Servyagro.Application\\DTOs\\ClienteDto.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\ClienteDto.cs",
+              "RelativeToolTip": "Servyagro.Application\\DTOs\\ClienteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:28:40.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Index.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Cliente\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Index.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Cliente\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:29:05.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Create.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Cliente\\Create.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Create.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Cliente\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:29:12.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Cliente\\Edit.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Edit.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Cliente\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:29:20.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Cliente\\Delete.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Cliente\\Delete.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Cliente\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:29:28.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MappingProfileTests.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\MappingProfileTests.cs",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\MappingProfileTests.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\MappingProfileTests.cs",
+              "RelativeToolTip": "Servyagro.Tests\\MappingProfileTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:20:19.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProveedorController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\ProveedorController.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Controllers\\ProveedorController.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Controllers\\ProveedorController.cs",
+              "RelativeToolTip": "Servyagro.Web\\Controllers\\ProveedorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:23:41.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Index.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Proveedor\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Index.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Proveedor\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:24:00.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Create.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Proveedor\\Create.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Create.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Proveedor\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:24:08.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Proveedor\\Edit.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Edit.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Proveedor\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:24:16.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Proveedor\\Delete.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Proveedor\\Delete.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Proveedor\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T17:24:23.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProveedorDto.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\ProveedorDto.cs",
+              "RelativeDocumentMoniker": "Servyagro.Application\\DTOs\\ProveedorDto.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Application\\DTOs\\ProveedorDto.cs",
+              "RelativeToolTip": "Servyagro.Application\\DTOs\\ProveedorDto.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T17:16:43.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriaDtoTests.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\CategoriaDtoTests.cs",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\CategoriaDtoTests.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\CategoriaDtoTests.cs",
+              "RelativeToolTip": "Servyagro.Tests\\CategoriaDtoTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:20:06.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbContextTests.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\DbContextTests.cs",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\DbContextTests.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\DbContextTests.cs",
+              "RelativeToolTip": "Servyagro.Tests\\DbContextTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:20:56.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoriaEntityTests.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\CategoriaEntityTests.cs",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\CategoriaEntityTests.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\CategoriaEntityTests.cs",
+              "RelativeToolTip": "Servyagro.Tests\\CategoriaEntityTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:21:05.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\MSTestSettings.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\MSTestSettings.cs",
+              "RelativeToolTip": "Servyagro.Tests\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T15:03:51.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Program.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Program.cs",
+              "RelativeToolTip": "Servyagro.Web\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:54:12.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Proveedor.cs",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Entities\\Proveedor.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Proveedor.cs",
+              "RelativeToolTip": "Servyagro.Domain\\Entities\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:52:54.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Cliente.cs",
+              "RelativeToolTip": "Servyagro.Domain\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:53:21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwEkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T06:42:23.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Create.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Categoria\\Create.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Create.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Categoria\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAIBJwAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T06:23:28.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Categoria\\Edit.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Edit.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Categoria\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T06:33:14.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Index.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Categoria\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Index.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Categoria\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T06:14:43.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Views\\Categoria\\Delete.cshtml",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Views\\Categoria\\Delete.cshtml",
+              "RelativeToolTip": "Servyagro.Web\\Views\\Categoria\\Delete.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T06:39:02.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260526060619_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Infrastructure\\Migrations\\20260526060619_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Servyagro.Infrastructure\\Migrations\\20260526060619_InitialCreate.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Infrastructure\\Migrations\\20260526060619_InitialCreate.cs",
+              "RelativeToolTip": "Servyagro.Infrastructure\\Migrations\\20260526060619_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:06:20.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Servyagro.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj",
+              "RelativeToolTip": "Servyagro.Infrastructure\\Servyagro.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T04:33:41.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ServyagroDbContext.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Infrastructure\\Data\\ServyagroDbContext.cs",
+              "RelativeDocumentMoniker": "Servyagro.Infrastructure\\Data\\ServyagroDbContext.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Infrastructure\\Data\\ServyagroDbContext.cs",
+              "RelativeToolTip": "Servyagro.Infrastructure\\Data\\ServyagroDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:59:04.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Entities\\DetalleVenta.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\DetalleVenta.cs",
+              "RelativeToolTip": "Servyagro.Domain\\Entities\\DetalleVenta.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:53:44.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Venta.cs",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Entities\\Venta.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Venta.cs",
+              "RelativeToolTip": "Servyagro.Domain\\Entities\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:53:31.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Producto.cs",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Entities\\Producto.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Producto.cs",
+              "RelativeToolTip": "Servyagro.Domain\\Entities\\Producto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:53:08.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Categoria.cs",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Entities\\Categoria.cs",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Entities\\Categoria.cs",
+              "RelativeToolTip": "Servyagro.Domain\\Entities\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:52:43.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Servyagro.Web.csproj",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Servyagro.Web.csproj",
+              "RelativeDocumentMoniker": "Servyagro.Web\\Servyagro.Web.csproj",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Web\\Servyagro.Web.csproj",
+              "RelativeToolTip": "Servyagro.Web\\Servyagro.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T04:43:05.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Servyagro.Tests.csproj",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\Servyagro.Tests.csproj",
+              "RelativeDocumentMoniker": "Servyagro.Tests\\Servyagro.Tests.csproj",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Tests\\Servyagro.Tests.csproj",
+              "RelativeToolTip": "Servyagro.Tests\\Servyagro.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T04:31:40.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Servyagro.Domain.csproj",
+              "DocumentMoniker": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Servyagro.Domain.csproj",
+              "RelativeDocumentMoniker": "Servyagro.Domain\\Servyagro.Domain.csproj",
+              "ToolTip": "C:\\Proyectos\\Visual estudio\\Servyagro\\Servyagro.Domain\\Servyagro.Domain.csproj",
+              "RelativeToolTip": "Servyagro.Domain\\Servyagro.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T04:32:36.189Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

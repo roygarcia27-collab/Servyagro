@@ -1,0 +1,63 @@
+@model Servyagro.Application.DTOs.ProveedorDto
+
+@{
+    ViewData["Title"] = "Eliminar Proveedor";
+}
+
+<div class="container mt-4">
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm border-danger">
+
+                <div class="card-header bg-danger text-white">
+                    <h4 class="mb-0">Eliminar Proveedor</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="alert alert-warning">
+                        ¿Está seguro de eliminar este proveedor?
+                    </div>
+
+                    <dl class="row">
+                        <dt class="col-sm-4">Razón Social</dt>
+                        <dd class="col-sm-8">@Model.RazonSocial</dd>
+
+                        <dt class="col-sm-4">RUC</dt>
+                        <dd class="col-sm-8">@Model.Ruc</dd>
+
+                        <dt class="col-sm-4">Teléfono</dt>
+                        <dd class="col-sm-8">@Model.Telefono</dd>
+
+                        <dt class="col-sm-4">Dirección</dt>
+                        <dd class="col-sm-8">@Model.Direccion</dd>
+                    </dl>
+
+                    <form asp-action="Delete">
+
+                        <input type="hidden" asp-for="ProveedorId" />
+
+                        <div class="d-flex justify-content-between">
+
+                            <a asp-action="Index" class="btn btn-secondary">
+                                Cancelar
+                            </a>
+
+                            <button type="submit" class="btn btn-danger">
+                                Eliminar
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>

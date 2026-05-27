@@ -1,0 +1,248 @@
+﻿@model Servyagro.Web.ViewModels.VentaCreateViewModel
+
+@{
+    ViewData["Title"] = "Nueva Venta";
+    var productos = ViewData["Productos"] as dynamic;
+}
+
+<div class="container mt-4">
+
+    <div class="row justify-content-center">
+        <div class="col-md-12">
+
+            <div class="card shadow-sm">
+
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">Nueva Venta</h4>
+                </div>
+
+                <div class="card-body">
+
+                    <form asp-action="Create" method="post" id="ventaForm">
+
+                        <div asp-validation-summary="All" class="alert alert-danger"></div>
+
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="ClienteId" class="form-label"></label>
+                                    <select asp-for="ClienteId" class="form-select" id="clienteSelect">
+                                        <option value="">-- Seleccione un cliente --</option>
+                                        @foreach (var cliente in ViewBag.ClienteId.Items as IEnumerable<SelectListItem>)
+                                        {
+                                            <option value="@cliente.Value">@cliente.Text</option>
+                                        }
+                                    </select>
+                                    <span asp-validation-for="ClienteId" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label asp-for="FechaVenta" class="form-label"></label>
+                                    <input asp-for="FechaVenta" type="datetime-local" class="form-control" />
+                                    <span asp-validation-for="FechaVenta" class="text-danger"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr />
+
+                        <h6 class="mb-3">Agregar Productos</h6>
+
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label for="productoSelect" class="form-label">Producto</label>
+                                <select id="productoSelect" class="form-select">
+                                    <option value="">-- Seleccione un producto --</option>
+                                    @if (productos != null)
+                                    {
+                                        @foreach (var producto in productos)
+                                        {
+                                            <option value="@producto.ProductoId" data-nombre="@producto.Nombre" data-precio="@producto.PrecioVenta" data-stock="@producto.Stock">
+                                                @producto.Nombre - @producto.PrecioVenta.ToString("C") (Stock: @producto.Stock)
+                                            </option>
+                                        }
+                                    }
+                                </select>
+                            </div>
+
+                            <div class="col-md-2">
+                                <label for="cantidadInput" class="form-label">Cantidad</label>
+                                <input type="number" id="cantidadInput" class="form-control" min="1" value="1" />
+                            </div>
+
+                            <div class="col-md-3 d-flex align-items-end">
+                                <button type="button" class="btn btn-success" onclick="agregarProducto()">
+                                    Agregar
+                                </button>
+                            </div>
+                        </div>
+
+                        <hr />
+
+                        <h6 class="mb-3">Productos de la Venta</h6>
+
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover" id="detallesTable">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Producto</th>
+                                        <th class="text-center">Cantidad</th>
+                                        <th class="text-end">Precio Unitario</th>
+                                        <th class="text-end">Subtotal</th>
+                                        <th class="text-center">Acción</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="detallesBody">
+                                </tbody>
+                                <tfoot>
+                                    <tr class="table-light fw-bold">
+                                        <td colspan="3" class="text-end">Total:</td>
+                                        <td class="text-end" id="totalVenta">@Model.Total.ToString("C")</td>
+                                        <td></td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+
+                        <div id="detallesHidden"></div>
+
+                        <div class="d-flex justify-content-between mt-4">
+                            <a asp-action="Index" class="btn btn-secondary">
+                                Cancelar
+                            </a>
+
+                            <button type="submit" class="btn btn-success" id="guardarBtn">
+                                Guardar Venta
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        let detalleCount = 0;
+
+        function agregarProducto() {
+            const select = document.getElementById('productoSelect');
+            const cantidadInput = document.getElementById('cantidadInput');
+
+            if (!select.value) {
+                alert('Seleccione un producto');
+                return;
+            }
+
+            const cantidad = parseInt(cantidadInput.value);
+            if (cantidad <= 0) {
+                alert('Ingrese una cantidad válida');
+                return;
+            }
+
+            const option = select.options[select.selectedIndex];
+            const productoId = select.value;
+            const nombre = option.dataset.nombre;
+            const precio = parseFloat(option.dataset.precio);
+            const stock = parseInt(option.dataset.stock);
+
+            if (cantidad > stock) {
+                alert(`Stock insuficiente. Disponible: ${stock}`);
+                return;
+            }
+
+            const subtotal = cantidad * precio;
+
+            // Agregar fila a la tabla
+            const tbody = document.getElementById('detallesBody');
+            const row = document.createElement('tr');
+            row.id = `detalle-${detalleCount}`;
+            row.innerHTML = `
+                <td>${nombre}</td>
+                <td class="text-center">${cantidad}</td>
+                <td class="text-end">${precio.toLocaleString('es-ES', { style: 'currency', currency: 'PEN' })}</td>
+                <td class="text-end">${subtotal.toLocaleString('es-ES', { style: 'currency', currency: 'PEN' })}</td>
+                <td class="text-center">
+                    <button type="button" class="btn btn-sm btn-danger" onclick="eliminarProducto('${detalleCount}', ${subtotal})">
+                        Eliminar
+                    </button>
+                </td>
+            `;
+            tbody.appendChild(row);
+
+            // Agregar inputs ocultos
+            const detallesDiv = document.getElementById('detallesHidden');
+            detallesDiv.innerHTML += `
+                <input type="hidden" name="Detalles[${detalleCount}].ProductoId" value="${productoId}" />
+                <input type="hidden" name="Detalles[${detalleCount}].Cantidad" value="${cantidad}" />
+                <input type="hidden" name="Detalles[${detalleCount}].PrecioUnitario" value="${precio}" />
+                <input type="hidden" name="Detalles[${detalleCount}].Subtotal" value="${subtotal}" />
+            `;
+
+            detalleCount++;
+
+            // Limpiar inputs
+            select.value = '';
+            cantidadInput.value = '1';
+
+            // Actualizar total
+            actualizarTotal();
+        }
+
+        function eliminarProducto(index, subtotal) {
+            const row = document.getElementById(`detalle-${index}`);
+            row.remove();
+
+            // Remover inputs ocultos
+            const inputs = document.querySelectorAll(`input[name^="Detalles[${index}]"]`);
+            inputs.forEach(input => input.remove());
+
+            actualizarTotal();
+        }
+
+        function actualizarTotal() {
+            const tbody = document.getElementById('detallesBody');
+            const rows = tbody.querySelectorAll('tr');
+            let total = 0;
+
+            rows.forEach(row => {
+                const subtotalCell = row.cells[3];
+                const subtotalText = subtotalCell.innerText.replace(/[^\d,.-]/g, '').replace(',', '.');
+                total += parseFloat(subtotalText) || 0;
+            });
+
+            document.getElementById('totalVenta').innerText = total.toLocaleString('es-ES', { style: 'currency', currency: 'PEN' });
+
+            // Actualizar input oculto del total
+            let totalInput = document.getElementById('totalInput');
+            if (!totalInput) {
+                totalInput = document.createElement('input');
+                totalInput.id = 'totalInput';
+                totalInput.type = 'hidden';
+                totalInput.name = 'Total';
+                document.getElementById('detallesHidden').appendChild(totalInput);
+            }
+            totalInput.value = total;
+        }
+
+        document.getElementById('ventaForm').addEventListener('submit', function (e) {
+            const tbody = document.getElementById('detallesBody');
+            if (tbody.children.length === 0) {
+                e.preventDefault();
+                alert('Debe agregar al menos un producto a la venta');
+            }
+        });
+    </script>
+}
